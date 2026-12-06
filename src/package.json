@@ -17,7 +17,7 @@
     "axios": "^1.20.0",
     "bootstrap": "^5.3.8",
     "dayjs": "^1.11.23",
-    "dompurify": "^3.4.17",
+    "dompurify": "^3.5.0",
     "elastic-builder": "^4.1.0",
     "env-cmd": "^11.0.0",
     "papaparse": "^5.7.0",
