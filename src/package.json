@@ -20,7 +20,7 @@
     "dompurify": "^3.4.17",
     "elastic-builder": "^4.1.0",
     "env-cmd": "^11.0.0",
-    "papaparse": "^5.7.0",
+    "papaparse": "^5.7.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-idle-timer": "^5.7.3",
